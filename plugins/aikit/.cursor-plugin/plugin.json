@@ -1,0 +1,23 @@
+{
+  "name": "aikit",
+  "displayName": "AIKIT by Trading Checkup",
+  "version": "1.0.0",
+  "description": "Sourced exchange facts for 10 venues, bot code checks, trading error explainer, order pre-checks.",
+  "author": {
+    "name": "Trading Checkup",
+    "email": "hello@tradingcheckup.com"
+  },
+  "homepage": "https://tradingcheckup.com/aikit/?ref=reg.dir.cursor",
+  "repository": "https://github.com/avanciq/aikit-examples",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "trading",
+    "trading-bot",
+    "ccxt",
+    "mt5",
+    "exchange",
+    "order-check"
+  ],
+  "logo": "assets/logo.svg"
+}

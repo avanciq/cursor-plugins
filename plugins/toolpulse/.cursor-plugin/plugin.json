@@ -1,0 +1,21 @@
+{
+  "name": "toolpulse",
+  "displayName": "Toolpulse",
+  "version": "1.0.0",
+  "description": "Check an MCP server before use: up today? tools changed? hidden instructions? Signed tool seal.",
+  "author": {
+    "name": "Avanciq",
+    "email": "hello@avanciq.com"
+  },
+  "homepage": "https://toolpulse.avanciq.com/?ref=reg.dir.cursor",
+  "repository": "https://github.com/avanciq/toolpulse-check",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "security",
+    "mcp-security",
+    "tool-poisoning",
+    "monitoring"
+  ],
+  "logo": "assets/logo.svg"
+}

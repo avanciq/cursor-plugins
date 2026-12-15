@@ -1,0 +1,28 @@
+{
+  "name": "avanciq-plugins",
+  "owner": {
+    "name": "Avanciq",
+    "email": "hello@avanciq.com"
+  },
+  "metadata": {
+    "description": "Remote MCP servers from Avanciq: AIKIT (trading-bot facts and checks), Toolpulse (check MCP servers before use), Avanciq (business facts with receipts).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "aikit",
+      "source": "./plugins/aikit",
+      "description": "Sourced exchange facts for 10 venues, bot code checks, trading error explainer, order pre-checks."
+    },
+    {
+      "name": "toolpulse",
+      "source": "./plugins/toolpulse",
+      "description": "Check an MCP server before use: up today? tools changed? hidden instructions? Signed tool seal."
+    },
+    {
+      "name": "avanciq",
+      "source": "./plugins/avanciq",
+      "description": "VAT rates, BR/MX/PL codes, EN 16931 e-invoices, exact sums, free WCAG page check. No-key trial."
+    }
+  ]
+}

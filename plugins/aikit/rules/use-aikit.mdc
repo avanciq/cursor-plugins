@@ -1,0 +1,9 @@
+---
+description: Use AIKIT when writing or debugging trading-bot code, order sizing, or exchange error handling
+alwaysApply: false
+---
+- When code sends an order, call AIKIT `check_order` with the venue, symbol, side, size and price, and quote its per-rule verdict and nearest passing values.
+- Get tick size, lot size and minimum order from `symbol_spec`; fees, rate limits and error codes from `venue_facts`. Do not guess these numbers.
+- When an order is rejected or a log shows an MT5, Binance, Bybit or OKX error, call `explain_trading_error` with the pasted text.
+- When reviewing bot source (Python ccxt, Pine Script, MQL5), also run `check_bot_code`; it is a rule checker, and a clean result does not prove a bot is safe.
+- AIKIT is information only, not financial advice. It never says whether to trade.

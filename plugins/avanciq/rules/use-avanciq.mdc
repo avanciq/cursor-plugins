@@ -1,0 +1,9 @@
+---
+description: Use Avanciq for VAT/GST rates, e-invoice checks, exact business sums and accessibility checks
+alwaysApply: false
+---
+- For a VAT/GST rate on a date, call `vat_rate` instead of recalling rates from memory; quote the source, date and receipt id it returns.
+- Validate EN 16931 e-invoices with `einvoice_check`; check BR/MX/PL tax codes with `einvoice_rule`.
+- Use `verify_calculation` for exact money arithmetic.
+- `check_accessibility` runs a free automated WCAG check of one public page.
+- 'not_covered' means look it up at the authority; never guess. Facts and checks only, not tax or legal advice.

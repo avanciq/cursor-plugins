@@ -1,0 +1,23 @@
+{
+  "name": "avanciq",
+  "displayName": "Avanciq",
+  "version": "1.0.0",
+  "description": "VAT rates, BR/MX/PL codes, EN 16931 e-invoices, exact sums, free WCAG page check. No-key trial.",
+  "author": {
+    "name": "Avanciq",
+    "email": "hello@avanciq.com"
+  },
+  "homepage": "https://avanciq.com/agents/?ref=reg.dir.cursor",
+  "repository": "https://github.com/avanciq/avanciq-gemini-extension",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "vat",
+    "e-invoice",
+    "en16931",
+    "accessibility",
+    "wcag",
+    "tax"
+  ],
+  "logo": "assets/logo.svg"
+}

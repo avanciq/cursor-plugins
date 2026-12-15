@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "aikit": {
+      "url": "https://api.tradingcheckup.com/aikit/mcp"
+    }
+  }
+}

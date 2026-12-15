@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "avanciq": {
+      "url": "https://api.avanciq.com/connect/mcp"
+    }
+  }
+}
